@@ -1,0 +1,79 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+    background: linear-gradient(135deg,#6366f1,#22d3ee);
+    color:white;
+}
+
+h1{
+    margin-bottom:10px;
+}
+
+#status{
+    font-size:20px;
+    margin-bottom:15px;
+}
+
+.board{
+    width:90vw;
+    max-width:300px;
+    aspect-ratio:1/1;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:8px;
+}
+
+.cell{
+    background:#1e293b;
+    font-size:3rem;
+    font-weight:bold;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+.cell:hover{
+    background:#334155;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 25px;
+    border:none;
+    border-radius:8px;
+    background:#38bdf8;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+/* Winner popup */
+#winnerBox{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.7);
+    display:none;
+    justify-content:center;
+    align-items:center;
+}
+
+#winnerCard{
+    background:white;
+    color:black;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+}
